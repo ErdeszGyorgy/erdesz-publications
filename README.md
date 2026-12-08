@@ -10,7 +10,7 @@ All books in this collection explore practical artificial intelligence, system a
 
 ## Downloads
 
-* Browse book descriptions, previews, and direct download links on **[erdesz.info](https://erdesz.info)**.
+* Browse book descriptions, previews, and direct download links on <strong><a href="https://erdesz.info" target="_blank" rel="noopener noreferrer">erdesz.info</a></strong>.
 * Access the PDF editions and companion ZIP archives directly under **[Releases](../../releases)**.
 
 ## License & Usage Terms
