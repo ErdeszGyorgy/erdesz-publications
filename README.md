@@ -14,6 +14,6 @@ All books in this collection explore practical artificial intelligence, system a
 
 ## License & Usage Terms
 
-These works may be freely copied, distributed, and used for personal or educational purposes, provided proper attribution is given to the author (**György Erdész**, [erdesz.info](https://erdesz.info)). **Commercial use, retail distribution, or resale is strictly prohibited.**
+These works may be freely copied, distributed, and used for personal or educational purposes. **Commercial use, retail distribution, or resale is strictly prohibited.**
 
 Please refer to the license and disclaimer page inside each book for full terms.
